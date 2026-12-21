@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: g1-draw
+Version: 0.1.0
+Summary: Unitree G1 EDU U8 + BrainCo Revo 2 hybrid RL/IK physical OpenUI whiteboard & paper drawing simulator and controller
+Requires-Python: >=3.10
+Requires-Dist: mujoco>=3.0
+Requires-Dist: numpy>=1.24
+Requires-Dist: scipy>=1.10
+Requires-Dist: pillow>=10.0
+Requires-Dist: opencv-python>=4.8
+Requires-Dist: torch>=2.1
+Requires-Dist: imageio>=2.30
